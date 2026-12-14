@@ -55,7 +55,7 @@ This editor solves both. Pads persist, so links never need replacing.
 
 The browser talks to three independent Cloudflare Workers. None of them share a process with each other.
 
-![Architecture diagram of The SPOT Editor on Cloudflare](./docs/architecture.png)
+![Architecture diagram of The SPOT Editor on Cloudflare](./docs/images/architecture.png)
 
 - **Collaboration** syncs editor text, language selection, cursors, and names. PartyKit's `y-partyserver` runs Yjs inside a Durable Object, so I did not implement a Yjs server myself.
 - **Persistence** is a small REST API over D1. It does not know about Yjs or terminals.
